@@ -1,6 +1,6 @@
 # SAP SmartSupply GenAI Automation – Enterprise 
 Supply Chain Intelligence Platform
-Smart Analytics & Procurement (SAP) SmartSupply GenAI Automation
+Smart Analytics & Procurement (SAP) SmartSupply GenAI Automation.
 
 ---
 
